@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+*.h5
+*.csv
+*.xlsx
+
+# Models
+*.pth
+*.pt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment
+.env
+venv/
+env/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Test files
+pytest_cache/
+
+# Other
+*.bak
+*.old
+*.swp
